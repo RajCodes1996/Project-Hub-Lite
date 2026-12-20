@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Habit Tracker · Project 80</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="wrap">
+<header><div><h1>🔥 Habit Tracker</h1><p id="dt"></p></div><div class="hb"><button id="rs" class="ghost">Reset demo</button><button id="nw" class="pri">+ New habit</button></div></header>
+<section class="top">
+<div class="card ring-card"><div id="ring"><b id="rp"></b></div><div><small>Today</small><strong id="rt"></strong><span id="rm"></span></div></div>
+<div class="card stat"><small>Best current streak</small><b id="s1"></b></div>
+<div class="card stat"><small>Total check-ins</small><b id="s2"></b></div>
+<div class="card stat"><small>30-day completion</small><b id="s3"></b></div>
+<div class="card all"><small>All habits · last 26 weeks</small><div class="hm" id="hma"></div></div>
+</section>
+<main id="grid"></main></div>
+<dialog id="dlg"><form id="form"><h2 id="dh">New habit</h2>
+<label>Habit name<input id="nm" maxlength="30" required placeholder="e.g. Read 20 minutes"></label>
+<label>Icon<div id="ip" class="pick"></div></label><label>Colour<div id="cp" class="pick"></div></label>
+<div class="row"><button type="button" id="cn" class="ghost">Cancel</button><button class="pri">Save</button></div></form></dialog>
+<div id="toast" hidden><span id="tmsg"></span><button id="undo">Undo</button></div>
+<script src="app.js"></script></body></html>

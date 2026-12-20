@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Weather Dashboard · Project 82</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body data-sky="clear">
+<div class="wrap">
+<header><h1>⛅ Weather</h1>
+<div class="sb"><div class="sw"><input id="q" type="search" placeholder="Search a city…" autocomplete="off" aria-label="Search city" role="combobox" aria-expanded="false" aria-controls="sg"><ul id="sg" role="listbox" hidden></ul></div>
+<button id="gl" title="Use my location" aria-label="Use my location">📍</button><button id="un" title="Change units">°F</button><button id="rf" title="Refresh" aria-label="Refresh">↻</button></div></header>
+<div id="rc"></div>
+<div id="msg" hidden></div>
+<main id="out"></main>
+<footer>Data by <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> · free, no API key</footer>
+</div>
+<script src="app.js"></script></body></html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Expense Tracker · Project 79</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="wrap">
+<header><h1>💰 Expense Tracker</h1>
+<div class="nav"><button id="pv" aria-label="Previous month">◀</button><strong id="ml"></strong><button id="nx" aria-label="Next month">▶</button></div>
+<div class="hb"><button id="ex">⬇ Export CSV</button><button id="cl" class="ghost">Clear all</button></div></header>
+<section class="sum">
+<div class="card big"><small>Spent this month</small><b id="sp"></b>
+<div id="bar"><i></i></div><div class="bl"><span id="rm"></span><label>Budget ₹<input id="bg" type="number" min="0" step="100" placeholder="0" aria-label="Monthly budget"></label></div></div>
+<div class="card"><small>Daily average</small><b id="av"></b></div>
+<div class="card"><small>Top category</small><b id="tc"></b></div>
+<div class="card"><small>Transactions</small><b id="ct"></b></div>
+</section>
+<main>
+<div class="left">
+<form id="f" class="card"><h2 id="fh">Add expense</h2>
+<input id="t" placeholder="What did you spend on?" maxlength="40" required aria-label="Title">
+<div class="row"><input id="a" type="number" step="0.01" min="0.01" placeholder="Amount ₹" required aria-label="Amount"><select id="c" aria-label="Category"></select><input id="d" type="date" required aria-label="Date"></div>
+<div id="er" role="alert"></div>
+<div class="row"><button id="sb" class="pri">Add</button><button type="button" id="cn" class="ghost" hidden>Cancel</button></div></form>
+<div class="card"><div class="row"><h2>Transactions</h2><select id="fc" aria-label="Filter category"></select><input id="fq" type="search" placeholder="Search…" aria-label="Search"></div><ul id="ls"></ul></div>
+</div>
+<div class="right">
+<div class="card"><h2>By category</h2><canvas id="dn"></canvas><ul id="lg"></ul></div>
+<div class="card"><h2>Last 6 months</h2><canvas id="br"></canvas></div>
+</div></main></div>
+<div id="toast" hidden><span id="tmsg"></span><button id="undo">Undo</button></div>
+<script src="app.js"></script></body></html>

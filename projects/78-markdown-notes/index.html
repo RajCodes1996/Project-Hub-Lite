@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Markdown Notes · Project 78</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="app" data-view="edit">
+<aside id="side"><div class="sh"><h1>📝 Notes</h1><button id="nw" class="pri">+ New</button></div>
+<input id="sq" type="search" placeholder="Search notes…" aria-label="Search notes"><div id="flt"></div><ul id="lst"></ul></aside>
+<section id="editor"><div class="eh"><input id="ti" placeholder="Untitled note" aria-label="Title">
+<button id="pin" title="Pin note">📌</button><button id="ex" title="Export .md">⬇</button><button id="cp" title="Copy Markdown">⧉</button><button id="dl" title="Delete">🗑</button></div>
+<input id="tg" placeholder="tags, comma separated" aria-label="Tags">
+<div id="tb"><button data-a="b" title="Bold (Ctrl+B)"><b>B</b></button><button data-a="i" title="Italic (Ctrl+I)"><i>I</i></button><button data-a="h" title="Heading">H</button><button data-a="c" title="Inline code">&lt;/&gt;</button><button data-a="cb" title="Code block">{ }</button><button data-a="l" title="Link (Ctrl+K)">🔗</button><button data-a="ul" title="Bullet list">•</button><button data-a="ol" title="Numbered list">1.</button><button data-a="t" title="Task">☑</button><button data-a="q" title="Quote">❝</button></div>
+<textarea id="ed" spellcheck="false" placeholder="Write Markdown here…"></textarea><div id="st"></div></section>
+<section id="preview"><div class="ph">Live preview</div><article id="pv" class="md"></article></section>
+<nav id="mt"><button data-v="list">☰ Notes</button><button data-v="edit">✎ Edit</button><button data-v="prev">👁 Preview</button></nav>
+</div>
+<div id="toast" hidden><span id="tmsg"></span><button id="undo">Undo</button></div>
+<script src="app.js"></script></body></html>

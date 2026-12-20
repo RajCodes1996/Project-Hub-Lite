@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Focus Suite · Project 81</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="wrap" id="app" data-mode="focus">
+<header><h1>🍅 Focus Suite</h1><button id="rs" class="ghost">Reset demo</button></header>
+<main>
+<section class="card timer">
+<div id="tabs"><button data-m="focus">Focus</button><button data-m="short">Short break</button><button data-m="long">Long break</button></div>
+<div class="ringbox"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--c1)"/><stop offset="1" stop-color="var(--c2)"/></linearGradient></defs><circle class="bg" cx="100" cy="100" r="90"/><circle id="pg" cx="100" cy="100" r="90"/></svg>
+<div class="tx"><b id="tm">25:00</b><small id="ml">Focus</small></div></div>
+<div id="wk">Working on: <strong id="wt">Free focus</strong></div>
+<div class="ctl"><button id="go" class="pri">Start</button><button id="rt" title="Reset">↺</button><button id="sk" title="Skip">⏭</button></div>
+<small class="hint">Space = start / pause · session <span id="sn">1</span> of 4</small>
+<details><summary>⚙ Settings</summary><div class="set">
+<label>Focus (min)<input id="sf" type="number" min="1" max="90"></label><label>Short break<input id="ss" type="number" min="1" max="30"></label><label>Long break<input id="sl" type="number" min="1" max="60"></label><label>Daily goal (sessions)<input id="sg" type="number" min="1" max="20"></label>
+<label class="ck"><input id="sd" type="checkbox"> Sound</label><label class="ck"><input id="sa" type="checkbox"> Auto-start next</label></div></details>
+</section>
+<section class="card tasks"><h2>Tasks</h2>
+<form id="tf"><input id="ti" placeholder="What will you work on?" maxlength="50" required aria-label="Task"><select id="te" aria-label="Estimated pomodoros"></select><button class="pri">Add</button></form>
+<ul id="tl"></ul></section>
+<section class="card stats"><h2>Your focus</h2><div class="kpi"><div><b id="k1"></b><small>Today</small></div><div><b id="k2"></b><small>Sessions today</small></div><div><b id="k3"></b><small>This week</small></div><div><b id="k4"></b><small>Day streak</small></div></div>
+<div class="gl"><span id="gt"></span><div id="gb"><i></i></div></div><canvas id="ch"></canvas></section>
+<section class="card"><h2>Today's sessions</h2><ul id="lg"></ul></section>
+</main></div>
+<div id="toast" hidden></div>
+<script src="app.js"></script></body></html>
