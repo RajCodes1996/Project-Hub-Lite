@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Country Explorer · Project 86</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="wrap">
+<header><h1><a href="#" id="home">🌍 Country Explorer</a></h1><button id="rnd" title="Open a random country">🎲 Surprise me</button></header>
+<section id="vl">
+<div class="bar"><input id="q" type="search" placeholder="Search country or capital…" aria-label="Search" autocomplete="off">
+<select id="pp" aria-label="Population"></select><select id="so" aria-label="Sort"><option value="name">Sort: Name<option value="pop">Population ↓<option value="area">Area ↓<option value="den">Density ↓</select></div>
+<div id="rg" class="chips" role="group" aria-label="Region"></div>
+<div id="info" aria-live="polite"></div><div id="grid"></div><div class="more"><button id="mr" hidden>Show more</button></div>
+</section>
+<section id="vd" hidden></section>
+<section id="vc" hidden></section>
+<footer>Data: <a href="https://github.com/mledoze/countries" target="_blank" rel="noopener">world-countries</a> + World Bank population (2025) · flags by <a href="https://flagpedia.net" target="_blank" rel="noopener">Flagpedia</a></footer>
+</div>
+<div id="cb" hidden><span id="ct"></span><button id="cg" class="pri">Compare</button><button id="cx">Clear</button></div>
+<script src="data.js"></script>
+<script src="app.js"></script></body></html>

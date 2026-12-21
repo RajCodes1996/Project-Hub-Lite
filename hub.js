@@ -12,7 +12,7 @@ const P=[
 [83,'🪙','Crypto Tracker','Live prices, sortable table, sparklines, watchlist.',1,['API','Canvas','Sorting'],true,'83-crypto-tracker'],
 [84,'📚','Book Finder','Search millions of books with debounce and favourites.',1,['API','Debounce','Modal'],true,'84-book-finder'],
 [85,'🐙','GitHub Analyzer','Profile stats, language chart, compare two users.',1,['API','Charts','Compare'],true,'85-github-analyzer'],
-[86,'🌍','Country Explorer','Filter countries by region and population, compare them.',1,['API','Filters','Routing'],false,'86-country-explorer'],
+[86,'🌍','Country Explorer','Filter countries by region and population, compare them.',1,['JSON data','Filters','Routing'],true,'86-country-explorer'],
 [87,'🐍','Snake Pro','Levels, speed, high score and touch controls.',2,['Canvas','Game loop','Touch'],false,'87-snake-pro'],
 [88,'🔢','2048','Slide and merge tiles with animation and undo.',2,['Arrays','Animation','Undo'],false,'88-game-2048'],
 [89,'💣','Minesweeper','Flood-fill reveal, flags, timer and difficulty levels.',2,['Recursion','Grid','Timer'],false,'89-minesweeper'],
