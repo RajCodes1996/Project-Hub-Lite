@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Crypto Tracker · Project 83</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="wrap">
+<header><h1>🪙 Crypto Tracker</h1>
+<div class="tools"><input id="q" type="search" placeholder="Search coins…" aria-label="Search coins"><select id="cur" aria-label="Currency"><option value="usd">USD $<option value="inr">INR ₹<option value="eur">EUR €</select>
+<button id="wl" aria-pressed="false">☆ Watchlist</button><button id="rf" aria-label="Refresh now">↻</button></div></header>
+<section class="sum"><div class="card"><small>Market cap (top 50)</small><b id="s1">–</b></div><div class="card"><small>Top gainer 24h</small><b id="s2">–</b></div><div class="card"><small>Top loser 24h</small><b id="s3">–</b></div><div class="card"><small>Status</small><b id="s4">–</b></div></section>
+<div id="note" hidden></div>
+<div class="card tw"><table><thead><tr><th></th><th data-k="rank" class="rk">#</th><th data-k="name">Coin</th><th data-k="price" class="n">Price</th><th data-k="d24" class="n">24h</th><th data-k="d7" class="n h7">7d</th><th data-k="cap" class="n hc">Market cap</th><th class="sp">Last 7 days</th></tr></thead><tbody id="tb"></tbody></table><div id="em" hidden></div></div>
+<footer>Prices by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a> · free public API · not financial advice</footer>
+</div>
+<dialog id="dlg"><div class="dh"><img id="di" alt="" width="40" height="40"><div><strong id="dn"></strong><small id="ds"></small></div><button id="dx" aria-label="Close">✕</button></div>
+<div class="dp"><b id="dpr"></b><span id="dch"></span></div><div class="cw"><canvas id="bc"></canvas><div id="tip" hidden></div></div><div class="tiles" id="dt"></div><small>Chart: price over the last 7 days</small></dialog>
+<script src="app.js"></script></body></html>

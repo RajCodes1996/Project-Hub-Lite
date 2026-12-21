@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>GitHub Analyzer · Project 85</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="wrap">
+<header><h1>🐙 GitHub Analyzer</h1><div id="tabs" role="tablist"><button data-t="one" class="on" role="tab">Analyze</button><button data-t="two" role="tab">Compare</button></div></header>
+<form id="f1" class="bar"><input id="u1" placeholder="GitHub username, e.g. torvalds" autocomplete="off" aria-label="GitHub username"><button class="pri">Analyze</button></form>
+<form id="f2" class="bar" hidden><input id="a" placeholder="First user" autocomplete="off" aria-label="First username"><span class="vs">vs</span><input id="b" placeholder="Second user" autocomplete="off" aria-label="Second username"><button class="pri">Compare</button></form>
+<div id="ex" class="chips"></div>
+<div id="msg" hidden aria-live="polite"></div>
+<main id="out"></main>
+<footer>Data from the <a href="https://docs.github.com/rest" target="_blank" rel="noopener">GitHub REST API</a> · public data only · <span id="rl">API requests left: unknown (60 per hour)</span></footer>
+</div>
+<script src="app.js"></script></body></html>

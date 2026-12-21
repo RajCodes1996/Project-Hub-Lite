@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Book Finder · Project 84</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="wrap">
+<header><h1>📚 Book Finder</h1><button id="fv" aria-pressed="false">❤ Favourites <span id="fc">0</span></button></header>
+<form id="sf" class="bar" role="search"><input id="q" type="search" placeholder="Search millions of books…" autocomplete="off" aria-label="Search books">
+<select id="ty" aria-label="Search by"><option value="all">All fields<option value="title">Title<option value="author">Author<option value="subject">Subject</select>
+<select id="so" aria-label="Sort"><option value="">Relevance<option value="new">Newest<option value="old">Oldest<option value="rating">Top rated</select><button class="pri">Search</button></form>
+<div id="info" aria-live="polite"></div>
+<main id="grid"></main>
+<nav id="pg" hidden><button id="pv">◀ Prev</button><span id="pn"></span><button id="nx">Next ▶</button></nav>
+<footer>Data by <a href="https://openlibrary.org" target="_blank" rel="noopener">Open Library</a> · free, no API key</footer>
+</div>
+<dialog id="dlg"><button id="dx" aria-label="Close">✕</button><div class="bk"><div id="dc"></div><div class="bi"><h2 id="dt"></h2><p id="da" class="mu"></p><div id="dm" class="meta"></div><div id="ds" class="chips"></div><p id="dd"></p>
+<div class="act"><button id="df" class="pri"></button><a id="dl" target="_blank" rel="noopener">Open Library ↗</a></div></div></div></dialog>
+<script src="app.js"></script></body></html>
