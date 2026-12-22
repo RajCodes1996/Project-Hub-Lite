@@ -1,0 +1,28 @@
+:root{--bg:#070b18;--tx:#e8eeff;--mu:#8b98b8;--bd:rgba(148,163,255,.16);--ac:#8b5cf6;--ac2:#22d3ee;color-scheme:dark;
+ padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--tx);font:15px/1.5 system-ui,sans-serif;background-color:var(--bg);
+ background-image:radial-gradient(600px 400px at 10% 0,rgba(139,92,246,.18),transparent),radial-gradient(600px 400px at 100% 100%,rgba(34,211,238,.12),transparent);background-repeat:no-repeat}
+main{max-width:920px;margin:auto;padding:16px;text-align:center}
+h1{margin:4px 0 12px;font-size:1.6rem}
+.card{background:linear-gradient(160deg,#141d3d,#0c1228);border:1px solid var(--bd);border-radius:16px}
+button{font:inherit;color:var(--tx);background:#121a38;border:1px solid var(--bd);border-radius:10px;padding:7px 12px;cursor:pointer}
+button.pri{background:linear-gradient(135deg,#7c3aed,#06b6d4);border:0;color:#fff;font-weight:700}
+button.on{border-color:var(--ac2);color:var(--ac2)}
+:focus-visible{outline:2px solid var(--ac2);outline-offset:1px}
+nav,.bar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap}
+.bar{margin:10px auto;padding:8px;max-width:420px}
+.bar.card{justify-content:space-between}
+#msg{min-height:1.5em;margin:4px;color:var(--ac2);font-weight:700}
+.scroll{overflow:auto;padding:10px;width:fit-content;max-width:100%;margin:auto}
+#board{display:grid;gap:2px;width:max-content;--s:32px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.row{display:contents}
+.cell{width:var(--s);height:var(--s);padding:0;border-radius:6px;font-weight:800;background:#29366b;touch-action:manipulation}
+.cell:hover{background:#35468a}
+.cell.open{background:#0b1024;cursor:default}
+.cell.boom{background:#b91c1c}
+.cell.bad{background:#7c2d12}
+.n1{color:#60a5fa}.n2{color:#4ade80}.n3{color:#f87171}.n4{color:#c084fc}.n5{color:#fbbf24}.n6{color:#22d3ee}.n7{color:#f472b6}.n8{color:#e2e8f0}
+.help{color:var(--mu);font-size:.85rem}
+@media(max-width:480px){#board{--s:30px}main{padding:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

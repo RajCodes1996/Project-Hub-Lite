@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Minesweeper</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>💣 Minesweeper</h1>
+<nav id="levels" aria-label="Difficulty"></nav>
+<div class="bar card">
+  <span title="Mines left">🚩 <b id="left">0</b></span>
+  <button id="new" class="pri" aria-label="New game">🙂 New</button>
+  <span title="Time">⏱ <b id="time">0</b>s</span>
+</div>
+<p id="msg" role="status" aria-live="polite"></p>
+<div class="scroll card"><div id="board" role="grid" aria-label="Minefield"></div></div>
+<div class="bar"><button id="flag" aria-pressed="false">🚩 Flag mode: off</button><span>Best: <b id="best">–</b></span><button id="reset">Reset best</button></div>
+<p class="help">Click to open. Right-click or long-press to flag. Click a number to open its neighbours once its flags match. Keys: arrows, Enter, F, R.</p>
+</main><script src="app.js"></script></body></html>
