@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Typing Master · Project 90</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="wrap">
+<header><h1>⌨️ Typing Master</h1><button id="hb" class="ghost" aria-pressed="false">📈 History</button></header>
+<div class="opts"><div class="g" id="gm" role="group" aria-label="Mode"></div><span class="sep"></span><div class="g" id="gs" role="group" aria-label="Length"></div><span class="sep" id="sp2"></span><div class="g" id="gd" role="group" aria-label="Difficulty"></div></div>
+<section id="stage">
+<div class="live"><div><small>WPM</small><b id="wpm">0</b></div><div><small>Accuracy</small><b id="acc">100%</b></div><div><small id="tl">Time</small><b id="tm">30</b></div></div>
+<div class="box" id="box"><div class="words"><div class="txt" id="txt"></div></div><div class="hint" id="hint">Click here or press any key to start typing</div>
+<input id="in" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Type the text shown"></div>
+<p class="tip"><kbd>Tab</kbd> or <kbd>Esc</kbd> = new text · the timer starts when you type the first letter</p>
+</section>
+<section id="res" class="card" hidden>
+<div class="rh"><div><small>Words per minute</small><div class="big" id="rw"></div><span id="rk" class="rank"></span> <span id="nb" class="nb" hidden>🏆 New best!</span></div>
+<div class="tiles" id="rt"></div></div>
+<h2>Speed during the test</h2><canvas id="rc"></canvas>
+<h2>Keys you missed most</h2><div id="ms" class="chips"></div>
+<div class="btns"><button id="again" class="pri">Try again</button><button id="nw">New text</button></div></section>
+<section id="hist" class="card" hidden><div class="hh"><h2>Your progress</h2><button id="hc" class="ghost">Clear history</button></div><canvas id="hcv"></canvas><div id="hl"></div></section>
+</div>
+<script src="app.js"></script></body></html>

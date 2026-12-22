@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Quiz Platform · Project 91</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="wrap">
+<header><h1>🧠 Quiz Platform</h1><div id="tabs" role="tablist"><button data-v="home" class="on" role="tab">Play</button><button data-v="board" role="tab">🏆 Leaderboard</button></div></header>
+
+<section id="home">
+<div class="card set"><label>Your name<input id="nm" maxlength="16" placeholder="Player" autocomplete="off"></label>
+<div><small>Questions</small><div class="g" id="gn"></div></div><div><small>Time per question</small><div class="g" id="gt"></div></div></div>
+<h2>Choose a topic</h2><div id="cats"></div></section>
+
+<section id="quiz" hidden>
+<div class="qh"><div class="qi"><b id="qn"></b><span id="qs"></span></div><button id="qq" class="ghost">Quit</button></div>
+<div class="pb"><i id="pg"></i></div><div class="tb" id="tbar"><i id="tf"></i><span id="tt"></span></div>
+<div class="card"><h3 id="qt"></h3><div id="op" role="group" aria-label="Answers"></div>
+<div class="act"><button id="ff" class="ghost" title="Remove two wrong answers (once per quiz)">✂ 50 / 50</button></div>
+<div id="fb" hidden aria-live="polite"></div><button id="nx" class="pri" hidden>Next →</button></div>
+<p class="tip">Press 1–4 to answer · Enter for next</p></section>
+
+<section id="result" class="card" hidden>
+<div class="rh"><div><small id="rc"></small><div class="big" id="rs"></div><span class="rank" id="rg"></span> <span class="nb" id="nb" hidden>🏆 New best!</span></div><div class="tiles" id="rt"></div></div>
+<div class="btns"><button id="pa" class="pri">Play again</button><button id="ch">Change topic</button><button id="sh">Copy result</button><button id="lb">🏆 Leaderboard</button></div>
+<div class="hh"><h2>Review your answers</h2><label class="ck"><input type="checkbox" id="wo"> Wrong only</label></div><div id="rv"></div></section>
+
+<section id="board" class="card" hidden><div class="hh"><h2>Top scores on this device</h2><select id="bf" aria-label="Filter topic"></select></div><div id="bl"></div><button id="bc" class="ghost">Clear leaderboard</button></section>
+</div>
+<div id="toast" hidden></div>
+<script src="questions.js"></script>
+<script src="app.js"></script></body></html>
