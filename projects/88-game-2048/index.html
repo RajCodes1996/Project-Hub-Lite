@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>2048 · Project 88</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="wrap">
+<header><h1>2048</h1><div class="sc"><div><small>Score</small><b id="sc">0</b></div><div><small>Best</small><b id="bs">0</b></div></div></header>
+<div class="bar"><button id="nw" class="pri">New game</button><button id="un">↶ Undo</button><select id="sz" aria-label="Board size"><option value="3">3 × 3</option><option value="4" selected>4 × 4</option><option value="5">5 × 5</option><option value="6">6 × 6</option></select></div>
+<p class="goal">Join equal tiles to reach <b id="tg">2048</b>!</p>
+<div class="board" id="bd" tabindex="0" aria-label="Game board">
+<div class="cells" id="cl"></div><div class="tiles" id="tl"></div>
+<div id="ov" hidden><div class="box"><h2 id="ot"></h2><p id="op"></p><div class="btns"><button id="b1" class="pri"></button><button id="b2"></button></div></div></div>
+</div>
+<p class="tip">Arrow keys or WASD · swipe on a phone · Z to undo · N for a new game</p>
+</div>
+<script src="app.js"></script></body></html>

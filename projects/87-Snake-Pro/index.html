@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Snake Pro · Project 87</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="wrap">
+<header><h1>🐍 Snake Pro</h1>
+<div class="ctl"><select id="md" aria-label="Game mode"><option value="classic">Classic (walls)<option value="wrap">Wrap-around</select><button id="sn" aria-pressed="true" title="Sound">🔊</button></div></header>
+<div class="hud"><div><small>Score</small><b id="sc">0</b></div><div><small>Best</small><b id="hi">0</b></div><div><small>Level</small><b id="lv">1</b></div><div><small>Length</small><b id="ln">3</b></div></div>
+<div class="board"><canvas id="cv" aria-label="Snake game board"></canvas>
+<div id="ov"><div class="box"><h2 id="ot"></h2><p id="op"></p><button id="pb" class="pri"></button><small id="oh"></small></div></div><div id="toast" hidden></div></div>
+<div class="pad" aria-label="On-screen controls"><button data-d="up" aria-label="Up">▲</button><button data-d="left" aria-label="Left">◀</button><button data-d="p" aria-label="Pause">⏯</button><button data-d="right" aria-label="Right">▶</button><button data-d="down" aria-label="Down">▼</button></div>
+<p class="tip">Arrow keys or WASD to move · Space to pause · R to restart · swipe on a phone</p>
+</div>
+<script src="app.js"></script></body></html>
