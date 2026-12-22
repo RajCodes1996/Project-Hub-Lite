@@ -18,7 +18,7 @@ const P=[
 [89,'💣','Minesweeper','Flood-fill reveal, flags, timer and difficulty levels.',2,['Recursion','Grid','Timer'],true,'89-minesweeper'],
 [90,'⌨️','Typing Master','WPM and accuracy engine with result charts.',2,['Events','Maths','Charts'],true,'90-typing-master'],
 [91,'🧠','Quiz Platform','Categories, timer, scoring and a leaderboard.',2,['JSON','Timers','Storage'],true,'91-quiz-platform'],
-[92,'🎨','Portfolio Template','Responsive, animated, dark-mode portfolio site.',3,['CSS Grid','Observer','Validation'],false,'92-portfolio-template'],
+[92,'🎨','Portfolio Template','Responsive, animated, dark-mode portfolio site.',3,['CSS Grid','Observer','Validation'],true,'92-portfolio-template'],
 [93,'📊','Admin Dashboard','KPI cards, charts and a sortable, paginated table.',3,['Tables','Charts','CSV'],false,'93-admin-dashboard'],
 [94,'🖼️','Image Editor','Upload, filter, crop, rotate and download images.',3,['Canvas','Pixels','Files'],false,'94-image-editor'],
 [95,'✏️','Whiteboard','Draw with tools and colours, undo/redo, export PNG.',3,['Pointer','Canvas','History'],false,'95-whiteboard'],

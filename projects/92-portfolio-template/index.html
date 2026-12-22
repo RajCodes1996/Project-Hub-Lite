@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Asha Verma · Portfolio</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<!-- Edit the text below to make this portfolio yours. "Asha Verma" is a sample person. -->
+<header>
+  <a class="logo" href="#home">Asha Verma</a>
+  <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav"><a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+  <button id="theme" aria-label="Switch theme">☀️</button>
+</header>
+<main>
+  <section id="home" class="hero">
+    <div><h1>I build web apps that feel simple to use.</h1>
+    <p>Front-end developer and computer science student, open to internships.</p>
+    <p><a class="btn pri" href="#work">See my work</a> <a class="btn" href="#contact">Contact me</a></p></div>
+    <pre class="card" aria-label="Profile summary">const asha = {
+  role: "Front-end developer",
+  likes: ["clean UI", "small tools"],
+  learning: "TypeScript"
+};</pre>
+  </section>
+  <section id="about" class="reveal">
+    <h2>About</h2>
+    <p>I enjoy turning rough ideas into clear, accessible pages. I care about readable code and fast loading.</p>
+    <ul class="skills"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li><li>Python</li></ul>
+  </section>
+  <section id="work" class="reveal">
+    <h2>Work</h2>
+    <div class="grid">
+      <article class="card"><span>🗂️</span><h3>Task board</h3><p>Drag-and-drop planner that saves in the browser.</p></article>
+      <article class="card"><span>🌦️</span><h3>Weather app</h3><p>City search with a week-long forecast.</p></article>
+      <article class="card"><span>🎮</span><h3>Puzzle game</h3><p>Keyboard and touch friendly, with best scores.</p></article>
+    </div>
+  </section>
+  <section id="contact" class="reveal">
+    <h2>Contact</h2>
+    <form class="card" novalidate>
+      <label>Name<input name="name" autocomplete="name"><small id="e-name"></small></label>
+      <label>Email<input name="email" type="email" autocomplete="email"><small id="e-email"></small></label>
+      <label>Message<textarea name="message" rows="4" maxlength="500"></textarea><small id="e-message"></small></label>
+      <div class="row"><span id="count">0/500</span><button class="btn pri">Check message</button></div>
+      <p id="ok" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer>© <span id="year"></span> Asha Verma</footer>
+<script src="app.js"></script></body></html>
