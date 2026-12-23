@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Whiteboard</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>✏️ Whiteboard</h1>
+<div class="bar card">
+  <span id="tools" role="group" aria-label="Tools"></span>
+  <span id="colors" role="group" aria-label="Colours"></span>
+  <input id="color" type="color" value="#111827" aria-label="Custom colour">
+  <label>Size <input id="size" type="range" min="1" max="40" value="4"></label>
+  <button id="undo">↶ Undo</button><button id="redo">↷ Redo</button>
+  <button id="clear">🗑 Clear</button><button id="export" class="pri">Export PNG</button>
+</div>
+<canvas id="board" width="1200" height="750" aria-label="Drawing area"></canvas>
+<p class="help">Keys: P pen, E eraser, L line, R rectangle, O ellipse, Ctrl+Z undo, Ctrl+Y redo.</p>
+</main><script src="app.js"></script></body></html>
