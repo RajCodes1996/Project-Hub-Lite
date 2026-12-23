@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Music Player</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>🎵 Music Player</h1>
+<section class="card">
+  <canvas id="viz" width="600" height="180" aria-hidden="true"></canvas>
+  <h2 id="title">Pick a track</h2>
+  <div class="row"><span id="now">0:00</span><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek"><span id="total">0:00</span></div>
+  <div class="row mid">
+    <button id="shuffle" aria-pressed="false">🔀 Shuffle</button>
+    <button id="prev" aria-label="Previous">⏮</button>
+    <button id="play" class="pri" aria-label="Play">▶</button>
+    <button id="next" aria-label="Next">⏭</button>
+    <button id="repeat" aria-pressed="false">🔁 Repeat one</button>
+  </div>
+  <label class="row">🔊 <input id="volume" type="range" min="0" max="1" step="0.05" value="0.7" aria-label="Volume"></label>
+</section>
+<section class="card">
+  <ol id="list"></ol>
+  <label class="btn">+ Add audio files<input id="files" type="file" accept="audio/*" multiple></label>
+  <p id="msg" role="status">Demo tunes are generated in your browser.</p>
+</section>
+</main><audio id="audio"></audio><script src="app.js"></script></body></html>

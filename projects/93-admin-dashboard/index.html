@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Admin Dashboard · Project 93</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>try{var t=localStorage.getItem('theme93');if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="app">
+<aside id="sb" aria-label="Sidebar"><div class="logo"><span class="lg">📈</span><b>Admin<i>Hub</i></b></div>
+<nav id="nv"><a href="#overview" data-r="overview"><span>📊</span><em>Overview</em></a><a href="#orders" data-r="orders"><span>🧾</span><em>Orders</em></a></nav>
+<div class="sf"><button id="th" title="Toggle theme"><span>🌙</span><em>Theme</em></button><button id="cl" title="Collapse sidebar"><span>◀</span><em>Collapse</em></button></div></aside>
+<div id="ov" hidden></div>
+<div id="mn">
+<header class="tp"><button id="mb" aria-label="Open menu">☰</button><h1 id="ttl">Overview</h1>
+<div class="tr"><label class="rg">Period <select id="rg"><option value="7">Last 7 days<option value="30">Last 30 days<option value="90">Last 90 days</select></label><div class="usr" title="Signed in as Admin">AD</div></div></header>
+
+<main>
+<section id="v-overview">
+<div class="kp" id="kp"></div>
+<div class="g2"><div class="card"><div class="ch"><h2>Revenue</h2><small class="lg2"><i class="d1"></i> This period <i class="d2"></i> Previous period</small></div><div class="cw"><canvas id="c1" aria-label="Revenue line chart"></canvas><div id="tip" hidden></div></div></div>
+<div class="card"><h2>Sales by category</h2><canvas id="c2" aria-label="Sales by category"></canvas><ul class="lgd" id="lg"></ul></div></div>
+<div class="g3"><div class="card"><h2>Top products</h2><div id="tp"></div></div><div class="card"><h2>Order status</h2><div class="sbar" id="sbar"></div><ul class="lgd" id="sl"></ul></div>
+<div class="card"><div class="ch"><h2>Recent orders</h2><a href="#orders" class="lk">View all →</a></div><div id="rc"></div></div></div>
+</section>
+
+<section id="v-orders" hidden>
+<div class="card">
+<div class="tb"><input id="q" type="search" placeholder="Search order, customer or product…" aria-label="Search orders"><select id="cat" aria-label="Category"></select>
+<div class="chips" id="st" role="group" aria-label="Status"></div><button id="ex" class="pri">⬇ Export CSV</button></div>
+<div class="tw"><table><thead id="th2"></thead><tbody id="tbd"></tbody></table><div id="em" hidden>No orders match your filters.</div></div>
+<div class="pg"><small id="pi"></small><div class="pc" id="pn"></div><label class="ps">Rows <select id="ps"><option>10<option>25<option>50</select></label></div></div>
+</section>
+</main></div></div>
+
+<aside id="dr" hidden aria-label="Order details"><div class="dh"><h2 id="dt"></h2><button id="dx" aria-label="Close">✕</button></div><div id="db"></div></aside>
+<div id="dov" hidden></div>
+<script src="app.js"></script></body></html>

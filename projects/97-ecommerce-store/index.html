@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mini Store</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>🛒 Mini Store</h1><button id="openCart" class="pri">Cart (<span id="count">0</span>)</button></header>
+<main>
+  <div class="filters card">
+    <input id="search" type="search" placeholder="Search products" aria-label="Search products">
+    <select id="category" aria-label="Category"></select>
+    <select id="sort" aria-label="Sort"><option value="">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rating">Top rated</option></select>
+    <label>Up to <b id="maxText"></b> <input id="max" type="range" min="200" max="3000" step="100" value="3000"></label>
+  </div>
+  <p id="found" role="status"></p>
+  <div id="grid"></div>
+</main>
+<dialog id="cart" class="card">
+  <div class="line"><h2>Your cart</h2><button id="close" aria-label="Close cart">✕</button></div>
+  <div id="items"></div>
+  <div id="totals"></div>
+  <form id="checkout" novalidate>
+    <h3>Delivery details</h3>
+    <p class="mu">Demo only: no payment is taken and nothing is sent.</p>
+    <label>Name<input name="name" autocomplete="name"><small></small></label>
+    <label>Email<input name="email" type="email" autocomplete="email"><small></small></label>
+    <label>Address<textarea name="address" rows="2"></textarea><small></small></label>
+    <label>PIN code<input name="pin" inputmode="numeric" maxlength="6" autocomplete="postal-code"><small></small></label>
+    <button class="pri">Place demo order</button>
+  </form>
+  <p id="done" role="status"></p>
+</dialog>
+<script src="data.js"></script><script src="app.js"></script></body></html>

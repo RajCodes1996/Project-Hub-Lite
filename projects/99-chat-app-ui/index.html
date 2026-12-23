@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Chat App</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="card">
+<header>
+  <h1>💬 Chat</h1>
+  <label>Name <input id="name" maxlength="20"></label>
+  <select id="room" aria-label="Room"><option>General</option><option>Projects</option><option>Random</option></select>
+  <button id="clear">Clear room</button>
+</header>
+<p id="online" role="status"></p>
+<ol id="messages" aria-live="polite"></ol>
+<p id="typing"></p>
+<form><input id="text" maxlength="500" autocomplete="off" placeholder="Type a message" aria-label="Message"><button class="pri">Send</button></form>
+<p class="help">Open this page in a second tab to chat between tabs. When you are alone, a demo bot replies.</p>
+</main><script src="app.js"></script></body></html>

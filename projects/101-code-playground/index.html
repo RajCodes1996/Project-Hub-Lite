@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Code Playground</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <h1>💻 Code Playground</h1>
+  <button id="run" class="pri">▶ Run</button>
+  <label><input id="auto" type="checkbox" checked> Auto-run</label>
+  <button id="share">Share link</button>
+  <button id="download">Download</button>
+  <button id="reset">Reset</button>
+</header>
+<p id="msg" role="status"></p>
+<input id="link" aria-label="Share link" readonly hidden>
+<main>
+  <section class="editors">
+    <label>HTML<textarea id="html" spellcheck="false"></textarea></label>
+    <label>CSS<textarea id="css" spellcheck="false"></textarea></label>
+    <label>JavaScript<textarea id="js" spellcheck="false"></textarea></label>
+  </section>
+  <section class="output">
+    <iframe id="preview" sandbox="allow-scripts" title="Preview"></iframe>
+    <pre id="console" aria-label="Console"></pre>
+  </section>
+</main>
+<script src="app.js"></script></body></html>

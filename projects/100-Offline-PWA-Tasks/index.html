@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#070b18"><title>Offline Tasks</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>📲 Offline Tasks</h1>
+<p id="status" role="status"></p>
+<button id="install" class="pri" hidden>Install app</button>
+<form class="card"><input id="text" maxlength="200" placeholder="New task" aria-label="New task"><input id="due" type="date" aria-label="Due date"><button class="pri">Add</button></form>
+<div id="filters"></div>
+<ul id="list"></ul>
+<p id="left"></p>
+<div><button id="clear">Delete completed</button> <button id="undo" hidden>Undo delete</button></div>
+</main><script src="app.js"></script></body></html>

@@ -23,11 +23,11 @@ const P=[
 [94,'🖼️','Image Editor','Upload, filter, crop, rotate and download images.',3,['Canvas','Pixels','Files'],true,'94-image-editor'],
 [95,'✏️','Whiteboard','Draw with tools and colours, undo/redo, export PNG.',3,['Pointer','Canvas','History'],true,'95-whiteboard'],
 [96,'📄','Resume Builder','Fill a form, see a live preview, print to PDF.',3,['Forms','Templates','Print'],true,'96-resume-builder'],
-[97,'🛒','E-commerce Store','Products, filters, cart and checkout validation.',4,['State','Cart','Forms'],false,'97-ecommerce-store'],
-[98,'🎵','Music Player','Playlist, controls and a live audio visualizer.',4,['Audio API','Canvas','Events'],false,'98-music-player'],
-[99,'💬','Chat App UI','Messages, typing indicator and multi-tab sync.',4,['Broadcast','State','UI'],false,'99-chat-app-ui'],
-[100,'📲','Offline PWA Tasks','Installable task manager that works offline.',4,['PWA','Service Worker','Cache'],false,'100-offline-pwa-tasks'],
-[101,'💻','Mini Code Playground','HTML, CSS and JS editors with live preview.',4,['iframe','Editors','Share'],false,'101-code-playground']
+[97,'🛒','E-commerce Store','Products, filters, cart and checkout validation.',4,['State','Cart','Forms'],true,'97-ecommerce-store'],
+[98,'🎵','Music Player','Playlist, controls and a live audio visualizer.',4,['Audio API','Canvas','Events'],true,'98-music-player'],
+[99,'💬','Chat App UI','Messages, typing indicator and multi-tab sync.',4,['Broadcast','State','UI'],true,'99-chat-app-ui'],
+[100,'📲','Offline PWA Tasks','Installable task manager that works offline.',4,['PWA','Service Worker','Cache'],true,'100-offline-pwa-tasks'],
+[101,'💻','Mini Code Playground','HTML, CSS and JS editors with live preview.',4,['iframe','Editors','Share'],true,'101-code-playground']
 ];
 const FILES=['index.html','style.css','app.js','README.md'];
 const $=i=>document.getElementById(i);let lvl=-1,cur=null,mode='l';
